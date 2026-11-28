@@ -3,12 +3,14 @@
 Anyways you can checkout my work.
 
 #### Building
-- **[Milo](https://github.com/shubhook/milo)** - AI teammates that run on your own machine. v1, in beta.
 - **[Helm](https://github.com/shubhook/helm)** - a native code editor for macOS written in Rust. In development.
 
 #### Built
 - **[Huddle](https://chatonhuddle.vercel.app)** - live team chat, built to learn how real-time messaging really works.
 - **[SkillSync.ai](https://aiskillsync.vercel.app/)** - finds non-generic project ideas that match your tech stack.
+
+#### Public Archive (Stuff that other people built before me and are actually good so I just archived mine)
+- **[Milo](https://github.com/shubhook/milo)** - AI teammates that run on your own machine. v1, in beta.
 
 #### Open source
 - **[#2551 Cap](https://github.com/CapSoftware/Cap/pull/2551)** - merged: faster Linux screen capture via X11 shared memory, 1080p recording from ~41 to ~59 fps.
